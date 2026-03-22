@@ -1,7 +1,2 @@
-Hello
-World
-
-Additional line
-Anything
-
-From another branch
+hi
+how are you
